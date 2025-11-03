@@ -29,7 +29,7 @@ dependencies:
   # include the todos_repository package
   todos_repository:
     path: packages/todos_repository
-  uuid: ^4.5.1
+  uuid: ^4.5.2
 
 dev_dependencies:
   bloc_test: ^10.0.0
